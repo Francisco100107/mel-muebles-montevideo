@@ -1,0 +1,12 @@
+[
+  {"p": "¿Los muebles se hacen a medida?", "r": "Sí. Mel Muebles hace trabajos de carpintería a medida. Los muebles que ves en esta web ya fueron hechos para otros espacios y sirven como punto de partida para el tuyo."},
+  {"p": "¿Qué tipo de muebles hacen?", "r": "Placares, muebles de cocina y bajo mesadas, muebles de baño, escritorios, tocadores, organizadores, muebles de living y equipamiento para locales. Si lo que necesitás no está en la lista, preguntalo."},
+  {"p": "¿Cuánto cuesta pedir un presupuesto?", "r": "Nada. Los presupuestos son sin cargo."},
+  {"p": "¿Qué tengo que mandar para que me presupuesten?", "r": "Qué mueble querés, las medidas aproximadas del lugar y la terminación que te gusta. Si tenés fotos del espacio o una referencia, mandalas por WhatsApp. El formulario de presupuesto arma el mensaje por vos."},
+  {"p": "¿Puedo pedir un mueble parecido a uno de la web, con otras medidas?", "r": "Sí, para eso se trabaja a medida. Entrá al mueble que te gustó y consultá desde ahí: el mensaje ya sale con el nombre."},
+  {"p": "¿Con qué materiales y terminaciones trabajan?", "r": "En los trabajos publicados hay frentes en tonos madera, blancos, grises, con veta y ranurados. Contanos cuál te gusta y te confirmamos las opciones disponibles para tu mueble.", "pendiente": "Confirmar materiales (por ejemplo melamina, MDF o madera maciza), marcas y garantía."},
+  {"p": "¿Qué formas de pago aceptan?", "r": "Se puede pagar con Mercado Pago. Por otras formas de pago, consultanos por WhatsApp.", "pendiente": "Confirmar seña, cuotas, transferencia y efectivo."},
+  {"p": "¿Cuánto demora un mueble?", "r": "Depende del trabajo. Preguntá el plazo junto con el presupuesto.", "pendiente": "Confirmar plazos habituales de fabricación."},
+  {"p": "¿Hacen envíos e instalación?", "r": "Indicanos tu barrio o localidad al consultar y te decimos cómo se coordina la entrega y la colocación.", "pendiente": "Confirmar zonas, costo de envío y si la instalación está incluida."},
+  {"p": "¿Hacen muebles para locales?", "r": "Sí. En la web podés ver un local con exhibidores y mostrador y un salón con mesas, estantes y recepción."}
+]

@@ -1,0 +1,137 @@
+{
+  "categorias": [
+    {"id": "placares", "nombre": "Placares", "texto": "Corredizos, con puertas, en esquina. El interior se reparte según lo que haya que guardar."},
+    {"id": "cocinas", "nombre": "Cocinas", "texto": "Bajo mesadas, aéreos, columnas y barras."},
+    {"id": "living", "nombre": "Living", "texto": "Muebles de TV y bibliotecas."},
+    {"id": "banos", "nombre": "Baños", "texto": "Vanitorys y columnas."},
+    {"id": "locales", "nombre": "Locales", "texto": "Mostradores, exhibidores y mesas de trabajo."}
+  ],
+  "muebles": [
+    {
+      "slug": "placard-ranurado", "cat": "placares", "nombre": "Placard ranurado",
+      "bajada": "Frentes blancos con ranuras verticales, tiradores naranjas y base en tono madera.",
+      "texto": "Un placard de pared completa para dormitorio. Las puertas ranuradas apoyan sobre una línea de cuatro cajones en tono madera, y el lateral se abre hacia la puerta del cuarto como una biblioteca iluminada.",
+      "detalles": [["Frentes", "Blancos, con ranuras verticales"], ["Tiradores", "Circulares, color naranja"], ["Base", "Cuatro cajones en tono madera"], ["Interior", "Estantes, cajones y barral"], ["Lateral", "Estantes con luz incorporada"]],
+      "fotos": [["ranurado-1", "Placard ranurado blanco con tiradores circulares naranjas y cajones en tono madera"], ["ranurado-2", "Placard ranurado con los cuatro cajones inferiores abiertos"], ["ranurado-4", "Lateral del placard con estantes iluminados"], ["ranurado-3", "Interior del placard con estantes, cajones y barral"], ["ranurado-5", "Cajones interiores del placard"], ["ranurado-6", "Frente del placard con sus dos tiradores circulares"]],
+      "post": "DaEPfl0jgXb"
+    },
+    {
+      "slug": "placard-corredizo-con-espejo", "cat": "placares", "nombre": "Placard corredizo con espejo",
+      "bajada": "Dos hojas corredizas, una de espejo, con perfiles en tono aluminio.",
+      "texto": "Dos hojas corredizas que cierran el ancho del placard: una blanca y otra de espejo, que devuelve la luz de la ventana. Adentro, un lado para estantes y cajones y otro para colgar.",
+      "detalles": [["Apertura", "Dos hojas corredizas"], ["Frentes", "Uno blanco y uno de espejo"], ["Interior", "Estantes, dos cajones y barral"], ["Color", "Blanco"]],
+      "fotos": [["espejo-1", "Placard corredizo con hoja de espejo y cajones abiertos"], ["espejo-2", "Placard cerrado, con una hoja blanca y una de espejo"], ["espejo-3", "Interior con estantes y dos cajones"], ["espejo-4", "Sector para colgar, con barral y estantes"], ["espejo-5", "Cajones del placard abiertos"]],
+      "post": "DbyNbX6Dnp5"
+    },
+    {
+      "slug": "placard-con-cajonera-central", "cat": "placares", "nombre": "Placard con cajonera central",
+      "bajada": "Ocho cajones al centro y un nicho con tomas, entre dos cuerpos de puertas.",
+      "texto": "Pared completa en un tono gris claro con veta. En el centro, una cajonera de ocho cajones y un nicho con tomas de corriente; a los lados, cuerpos altos con estantes y barral; arriba, una línea de módulos de guardado.",
+      "detalles": [["Frentes", "Gris claro con veta"], ["Tiradores", "Negros, tipo barra"], ["Centro", "Nicho con tomas y ocho cajones"], ["Laterales", "Estantes, divisiones y barral"], ["Parte alta", "Módulos de guardado"]],
+      "fotos": [["cajonera-1", "Placard de pared completa con nicho y ocho cajones al centro"], ["cajonera-2", "Placard abierto, con estantes y barral a los lados"], ["cajonera-3", "Cajonera central con los ocho cajones abiertos"], ["cajonera-5", "Módulo superior abierto"], ["cajonera-4", "El placard en el dormitorio"]],
+      "post": "DWMFjIgjjS0"
+    },
+    {
+      "slug": "placard-en-esquina", "cat": "placares", "nombre": "Placard en esquina",
+      "bajada": "Dos frentes en L que resuelven el encuentro de las paredes.",
+      "texto": "Dos frentes que se encuentran en la esquina y aprovechan la altura del ambiente con una línea de puertas superiores. El interior, en blanco, combina barrales, estantes y cajones.",
+      "detalles": [["Forma", "En L"], ["Frentes", "Lisos, en tono gris cálido"], ["Tiradores", "Metálicos, tipo barra"], ["Interior", "Blanco, con barrales, estantes y cajones"]],
+      "fotos": [["esquina-1", "Placard en esquina cerrado, con puertas superiores"], ["esquina-2", "Placard en esquina con un cuerpo abierto y cajones"], ["esquina-3", "Cajones y barral del placard en esquina"], ["esquina-4", "Interior blanco del placard antes de colocar las puertas"]],
+      "post": "DZSYK0sjk3F"
+    },
+    {
+      "slug": "placard-de-frentes-lisos", "cat": "placares", "nombre": "Placard de frentes lisos",
+      "bajada": "Puertas enteras con veta clara, sin tiradores a la vista.",
+      "texto": "Puertas de veta clara que cubren toda la altura, sin tiradores a la vista. La misma terminación sigue por dentro, en estantes y cajones.",
+      "detalles": [["Frentes", "Veta clara, sin tiradores a la vista"], ["Interior", "Estantes, tres cajones y sector para colgar"], ["Parte alta", "Puertas superiores"]],
+      "fotos": [["liso-4", "Placard de frentes lisos con veta clara"], ["liso-2", "Interior con estantes y tres cajones"], ["liso-3", "Placard con las puertas abiertas"], ["liso-1", "Vista lateral del placard"]],
+      "post": "DXNoMSfDPsQ"
+    },
+    {
+      "slug": "cocina-con-estantes-iluminados", "cat": "cocinas", "nombre": "Cocina con estantes iluminados",
+      "bajada": "Frentes en tono madera sin tiradores y luz bajo los estantes.",
+      "texto": "Dos líneas enfrentadas. De un lado, estantes con luz incorporada sobre cajones en tono madera y una punta abierta; del otro, la pileta y los aéreos blancos. Los frentes abren sin tiradores.",
+      "detalles": [["Frentes", "Tono madera abajo, blanco arriba"], ["Apertura", "Sin tiradores a la vista"], ["Estantes", "Con luz incorporada"], ["Terminación", "Punta abierta con estantes"]],
+      "fotos": [["cocina-luz-1", "Estantes iluminados sobre cajones en tono madera"], ["cocina-luz-2", "Línea de la pileta con aéreos blancos y cajones en tono madera"], ["cocina-luz-3", "Punta abierta del bajo mesada"], ["cocina-luz-4", "Vista completa de los estantes con luz y la columna"], ["cocina-luz-6", "Las dos líneas de la cocina"], ["cocina-luz-5", "Cajones y pileta"]],
+      "post": "DbNtSIRjoH6"
+    },
+    {
+      "slug": "cocina-en-tono-madera", "cat": "cocinas", "nombre": "Cocina en tono madera",
+      "bajada": "Bajo mesada, aéreos y columna que rodean el espacio de la heladera.",
+      "texto": "Aéreos en dos alturas que siguen la forma del techo, bajo mesada y una columna que enmarca el lugar de la heladera y esconde el calefón. Las fotos son de la colocación, antes de la mesada.",
+      "detalles": [["Frentes", "Tono madera, sin tiradores a la vista"], ["Aéreos", "En dos alturas"], ["Columna", "Con espacio para calefón"], ["Espacios", "Nicho y lugar para heladera"]],
+      "fotos": [["cocina-azulejo-2", "Cocina en tono madera con azulejos bordó"], ["cocina-azulejo-3", "Aéreos y bajo mesada en tono madera"], ["cocina-azulejo-1", "Vista lateral de la cocina"], ["cocina-azulejo-4", "Columna y espacio para la heladera"], ["cocina-azulejo-5", "Columna abierta con el calefón"]],
+      "post": "DXaaqPGjFMJ"
+    },
+    {
+      "slug": "barra-de-punta-curva", "cat": "cocinas", "nombre": "Barra de punta curva",
+      "bajada": "Mesada redondeada, estantes curvos y cajones.",
+      "texto": "Una barra para la misma cocina en tono madera. La mesada termina en una curva que se repite en los estantes de abajo, y el costado suma cajones y divisiones verticales.",
+      "detalles": [["Mesada", "De punta redondeada"], ["Estantes", "Curvos, abiertos"], ["Guardado", "Cuatro cajones y divisiones verticales"], ["Color", "Tono madera"]],
+      "fotos": [["barra-3", "Barra de punta curva con los cajones abiertos"], ["barra-1", "Estantes curvos y frente de cajones"], ["barra-2", "Mesada redondeada vista de arriba"]],
+      "post": "DXaaqPGjFMJ"
+    },
+    {
+      "slug": "mueble-de-tv-con-biblioteca", "cat": "living", "nombre": "Mueble de TV con biblioteca",
+      "bajada": "Un mueble bajo a lo largo de la pared y una biblioteca hasta arriba.",
+      "texto": "Un mueble bajo recorre la pared del televisor y sube en una biblioteca abierta. La tapa y los estantes, en tono madera; los frentes, claros y sin tiradores.",
+      "detalles": [["Frentes", "Claros, sin tiradores a la vista"], ["Tapa y estantes", "Tono madera"], ["Biblioteca", "Abierta, sobre el mueble bajo"]],
+      "fotos": [["living-1", "Mueble de TV con biblioteca en el living"], ["living-3", "Detalle de la veta de la tapa"], ["living-2", "Estantes de la biblioteca junto al televisor"]],
+      "post": "DZqvSkVDM0G"
+    },
+    {
+      "slug": "vanitory-suspendido", "cat": "banos", "nombre": "Vanitory suspendido",
+      "bajada": "Tres frentes en tono madera y un estante corrido, despegado del piso.",
+      "texto": "Un vanitory suspendido para dos griferías. Arriba, tres frentes en tono madera; abajo, un estante abierto que recorre todo el largo. Las fotos son de la colocación, antes de la mesada.",
+      "detalles": [["Colocación", "Suspendido"], ["Frentes", "Tres, en tono madera"], ["Parte baja", "Estante abierto corrido"], ["Preparado para", "Dos griferías"]],
+      "fotos": [["vanitory-1", "Vanitory suspendido en tono madera con estante abierto"], ["vanitory-2", "Frente del vanitory"], ["vanitory-4", "Vanitory visto de frente con las dos griferías"], ["vanitory-3", "El vanitory en el baño"]],
+      "post": "DaEO63XjiaI"
+    },
+    {
+      "slug": "columna-de-bano", "cat": "banos", "nombre": "Columna de baño",
+      "bajada": "Alta, angosta y suspendida, con estantes adentro.",
+      "texto": "Una columna alta en el mismo tono madera que el vanitory. Las puertas continúan la veta y guardan un interior blanco con estantes.",
+      "detalles": [["Frentes", "Tono madera, sin tiradores a la vista"], ["Interior", "Blanco, con estantes"], ["Colocación", "Despegada del piso"]],
+      "fotos": [["columna-2", "Columna de baño suspendida en tono madera"], ["columna-1", "Encuentro de las puertas de la columna"], ["columna-3", "Columna abierta con sus estantes"]],
+      "post": "DaEO63XjiaI"
+    },
+    {
+      "slug": "exhibidores-para-local", "cat": "locales", "nombre": "Exhibidores para local",
+      "bajada": "Paneles, estanterías y mostrador de listones para un local comercial.",
+      "texto": "El equipamiento completo de un local: estanterías de pared, un panel en tono madera para exhibir fundas, mostrador con frente de listones y muebles bajos en gris oscuro.",
+      "detalles": [["Pared", "Estanterías y panel en tono madera"], ["Mostrador", "Frente de listones verticales"], ["Muebles bajos", "Gris oscuro"]],
+      "fotos": [["local-1", "Local con estanterías, panel exhibidor y mostrador de listones"], ["local-2", "Panel exhibidor en tono madera"], ["local-3", "Detalle del panel exhibidor"], ["local-4", "Panel y mueble bajo gris oscuro"]],
+      "post": "DeC90VRlOhR"
+    },
+    {
+      "slug": "mostrador-de-recepcion", "cat": "locales", "nombre": "Mostrador de recepción",
+      "bajada": "Un mostrador en L en tono madera con veta marcada.",
+      "texto": "Mostrador en L para la recepción de un salón. El frente y los laterales llevan la misma veta marcada, con nudos a la vista.",
+      "detalles": [["Forma", "En L"], ["Terminación", "Tono madera con veta marcada"]],
+      "fotos": [["salon-1", "Mostrador de recepción en tono madera"]],
+      "post": "DXLDMgqjK3v"
+    },
+    {
+      "slug": "mesas-y-tarima-para-salon", "cat": "locales", "nombre": "Mesas y tarima para salón",
+      "bajada": "Mesas de manicura, estantes para esmaltes y una tarima con apoyapiés.",
+      "texto": "Equipamiento para un salón de uñas: mesas de trabajo, estantes angostos para esmaltes y una tarima con apoyapiés y luz en el borde, en el mismo tono madera.",
+      "detalles": [["Mesas", "De trabajo, con patas en marco"], ["Estantes", "Angostos, para esmaltes"], ["Tarima", "Con apoyapiés y luz en el borde"]],
+      "fotos": [["salon-4", "Mesa de manicura y estantes para esmaltes"], ["salon-3", "Tarima con apoyapiés en tono madera"], ["salon-2", "Mesa larga de trabajo en el salón"]],
+      "post": "DXLACHUjEbx"
+    }
+  ],
+  "tambien": ["Escritorios", "Tocadores", "Organizadores"],
+  "proyectos": [
+    {"nombre": "Dormitorio en azul y naranja", "mueble": "placard-ranurado", "forma": "a", "fotos": ["ranurado-1", "ranurado-4", "ranurado-2", "ranurado-5"]},
+    {"nombre": "Living con biblioteca", "mueble": "mueble-de-tv-con-biblioteca", "forma": "b", "fotos": ["living-1", "living-3", "living-2"]},
+    {"nombre": "Local comercial", "mueble": "exhibidores-para-local", "forma": "c", "fotos": ["local-1", "local-2", "local-4"]},
+    {"nombre": "Cocina de dos líneas", "mueble": "cocina-con-estantes-iluminados", "forma": "d", "fotos": ["cocina-luz-3", "cocina-luz-1", "cocina-luz-2", "cocina-luz-6"]},
+    {"nombre": "Salón de uñas", "mueble": "mesas-y-tarima-para-salon", "forma": "e", "fotos": ["salon-3", "salon-1", "salon-4"]},
+    {"nombre": "Baño en gris y madera", "mueble": "vanitory-suspendido", "forma": "f", "fotos": ["vanitory-1", "columna-2", "vanitory-4"]},
+    {"nombre": "Placard con espejo", "mueble": "placard-corredizo-con-espejo", "forma": "b", "fotos": ["espejo-1", "espejo-2", "espejo-5"]},
+    {"nombre": "Cocina con barra curva", "mueble": "cocina-en-tono-madera", "forma": "c", "fotos": ["cocina-azulejo-2", "barra-3", "cocina-azulejo-3"]},
+    {"nombre": "Pared de guardado", "mueble": "placard-con-cajonera-central", "forma": "a", "fotos": ["cajonera-1", "cajonera-3", "cajonera-2", "cajonera-5"]},
+    {"nombre": "Placard en L", "mueble": "placard-en-esquina", "forma": "e", "fotos": ["esquina-2", "esquina-1", "esquina-4"]},
+    {"nombre": "Placard de veta clara", "mueble": "placard-de-frentes-lisos", "forma": "b", "fotos": ["liso-4", "liso-2", "liso-3"]}
+  ]
+}
